@@ -1,0 +1,13 @@
+Column,Meaning
+loan_id,Unique fictional loan ID
+issue_date,Loan issue date
+loan_amount,Original loan amount (USD)
+term_months,Loan term in months
+interest_rate,Annual interest rate (%)
+grade,Synthetic loan grade A-G
+annual_income,Fictional annual income (USD)
+dti,Debt-to-income ratio (%)
+purpose,Loan purpose
+state,Two-letter US state code
+loan_status,"Fully Paid, Current, Late, or Charged Off"
+total_payment,Synthetic amount paid to date (USD)
